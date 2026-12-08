@@ -143,7 +143,7 @@ These span several tables or depend on state, so constraints can't express them.
 
 ## Implementing in Prisma
 
-Prisma's schema can't express everything above. Create these migrations with `prisma migrate dev --create-only` and add the SQL by hand: `CHECK` constraints, the partial unique index on `season.is_current`, and `ON DELETE SET NULL (character_id)`. Cover each with an integration test that tries to write an invalid row. Map the user model to the table name with `@@map("app_user")`.
+Prisma's schema can't express everything above. Create these migrations with `prisma migrate dev --create-only` and add the SQL by hand: `CHECK` constraints, the partial unique index on `season.is_current`, and `ON DELETE SET NULL (character_id)`. Cover each with an integration test that tries to write an invalid row. Map the user model to the table name with `@@map("app_user")`. Prisma also creates list columns (`weapon_types`, `roles`, …) as nullable: add `NOT NULL` by hand in the same migration (`prisma migrate diff` ignores it, so CI stays green).
 
 ## BIS aggregation (later, not prioritised)
 
