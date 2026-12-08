@@ -22,6 +22,10 @@ const matrix: Record<string, Expectation> = {
   'GET /api/expansions': { anonymous: 200 },
   'GET /api/seasons': { anonymous: 200 },
   'GET /api/seasons/:code': { anonymous: 200, sample: '/api/seasons/MXS1' },
+  'GET /api/seasons/:code/items': {
+    anonymous: 200,
+    sample: '/api/seasons/MXS1/items',
+  },
   'GET /api/specs': { anonymous: 200 },
 };
 

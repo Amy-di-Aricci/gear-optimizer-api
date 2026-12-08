@@ -8,6 +8,8 @@ import {
   SeasonDetailDto,
   SeasonDto,
 } from './dto/reference.dto';
+import { ItemDto } from './dto/item.dto';
+import { ITEM_SELECT, toItemDto } from './item.mapper';
 
 // Seasons have no sort column: order by expansion, then start date (unknown
 // dates last), then code.
@@ -131,6 +133,29 @@ export class GameDataService {
           typeOrder[a.type] - typeOrder[b.type] || a.code.localeCompare(b.code),
       );
     return { ...toSeasonDto(row), instances };
+  }
+
+  // Every item that drops in the season's rotation: from its dungeons, and
+  // from the bosses of its raids. Ordered by item ID, so the response (and
+  // the snapshot file's hash) only changes when the data does.
+  async getSeasonItems(code: string): Promise<ItemDto[]> {
+    const season = await this.prisma.season.findUnique({
+      where: { code },
+      select: { id: true },
+    });
+    if (!season) throw new NotFoundException(`Season ${code} not found`);
+
+    const inSeason = { seasons: { some: { seasonId: season.id } } };
+    const rows = await this.prisma.item.findMany({
+      where: {
+        source: {
+          OR: [{ instance: inSeason }, { raidBoss: { instance: inSeason } }],
+        },
+      },
+      orderBy: { id: 'asc' },
+      select: ITEM_SELECT,
+    });
+    return rows.map(toItemDto);
   }
 
   async getClassesAndSpecs(): Promise<CharacterClassDto[]> {

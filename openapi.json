@@ -118,6 +118,60 @@
         "tags": ["game-data"]
       }
     },
+    "/api/seasons/{code}/items": {
+      "get": {
+        "operationId": "GameDataController_getSeasonItems",
+        "parameters": [
+          {
+            "name": "code",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "example": "MNS2",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Every item that drops in the season, in the legacy gear-store.json shape",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "oneOf": [
+                      {
+                        "$ref": "#/components/schemas/ArmorItemDto"
+                      },
+                      {
+                        "$ref": "#/components/schemas/WeaponItemDto"
+                      },
+                      {
+                        "$ref": "#/components/schemas/OffhandItemDto"
+                      },
+                      {
+                        "$ref": "#/components/schemas/TrinketItemDto"
+                      },
+                      {
+                        "$ref": "#/components/schemas/MiscItemDto"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Malformed season code"
+          },
+          "404": {
+            "description": "No season with this code"
+          }
+        },
+        "tags": ["game-data"]
+      }
+    },
     "/api/specs": {
       "get": {
         "operationId": "GameDataController_getSpecs",
@@ -160,6 +214,415 @@
           }
         },
         "required": ["status"]
+      },
+      "SecondaryStat": {
+        "type": "string",
+        "enum": ["CRIT", "HASTE", "VERS", "MASTERY"]
+      },
+      "ArmorSlot": {
+        "type": "string",
+        "enum": [
+          "HEAD",
+          "SHOULDER",
+          "CHEST",
+          "WRIST",
+          "HANDS",
+          "WAIST",
+          "LEGS",
+          "FEET"
+        ]
+      },
+      "ArmorType": {
+        "type": "string",
+        "enum": ["CLOTH", "LEATHER", "MAIL", "PLATE"]
+      },
+      "ArmorItemDto": {
+        "type": "object",
+        "properties": {
+          "itemId": {
+            "type": "number",
+            "description": "Blizzard item ID",
+            "example": 268283
+          },
+          "name": {
+            "type": "string",
+            "example": "Festerbloom Crown"
+          },
+          "imgId": {
+            "type": "string",
+            "description": "ImageKit key of the icon: images/icons/<imgId>.jpg",
+            "example": "268283"
+          },
+          "secondaryStats": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SecondaryStat"
+            }
+          },
+          "specialEffect": {
+            "type": "string",
+            "nullable": true
+          },
+          "lootSource": {
+            "oneOf": [
+              {
+                "type": "string",
+                "description": "Dungeon code",
+                "example": "FLOOD"
+              },
+              {
+                "$ref": "#/components/schemas/RaidBossLootSourceDto"
+              }
+            ]
+          },
+          "slot": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/ArmorSlot"
+              }
+            ]
+          },
+          "armorType": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/ArmorType"
+              }
+            ]
+          }
+        },
+        "required": [
+          "itemId",
+          "name",
+          "imgId",
+          "secondaryStats",
+          "specialEffect",
+          "lootSource",
+          "slot",
+          "armorType"
+        ]
+      },
+      "WeaponSlot": {
+        "type": "string",
+        "enum": ["MAINHAND", "TWOHAND"]
+      },
+      "WeaponType": {
+        "type": "string",
+        "enum": [
+          "DAGGER",
+          "FIST",
+          "AXE1H",
+          "MACE1H",
+          "SWORD1H",
+          "WARGLAIVE",
+          "WAND",
+          "POLEARM",
+          "STAFF",
+          "AXE2H",
+          "MACE2H",
+          "SWORD2H",
+          "BOW",
+          "CROSSBOW",
+          "GUN"
+        ]
+      },
+      "MainStat": {
+        "type": "string",
+        "enum": ["STR", "AGI", "INT"]
+      },
+      "WeaponItemDto": {
+        "type": "object",
+        "properties": {
+          "itemId": {
+            "type": "number",
+            "description": "Blizzard item ID",
+            "example": 268283
+          },
+          "name": {
+            "type": "string",
+            "example": "Festerbloom Crown"
+          },
+          "imgId": {
+            "type": "string",
+            "description": "ImageKit key of the icon: images/icons/<imgId>.jpg",
+            "example": "268283"
+          },
+          "secondaryStats": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SecondaryStat"
+            }
+          },
+          "specialEffect": {
+            "type": "string",
+            "nullable": true
+          },
+          "lootSource": {
+            "oneOf": [
+              {
+                "type": "string",
+                "description": "Dungeon code",
+                "example": "FLOOD"
+              },
+              {
+                "$ref": "#/components/schemas/RaidBossLootSourceDto"
+              }
+            ]
+          },
+          "slot": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/WeaponSlot"
+              }
+            ]
+          },
+          "weaponType": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/WeaponType"
+              }
+            ]
+          },
+          "mainStats": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/MainStat"
+            }
+          }
+        },
+        "required": [
+          "itemId",
+          "name",
+          "imgId",
+          "secondaryStats",
+          "specialEffect",
+          "lootSource",
+          "slot",
+          "weaponType",
+          "mainStats"
+        ]
+      },
+      "OffhandType": {
+        "type": "string",
+        "enum": ["SHIELD", "OFFHAND"]
+      },
+      "OffhandItemDto": {
+        "type": "object",
+        "properties": {
+          "itemId": {
+            "type": "number",
+            "description": "Blizzard item ID",
+            "example": 268283
+          },
+          "name": {
+            "type": "string",
+            "example": "Festerbloom Crown"
+          },
+          "imgId": {
+            "type": "string",
+            "description": "ImageKit key of the icon: images/icons/<imgId>.jpg",
+            "example": "268283"
+          },
+          "secondaryStats": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SecondaryStat"
+            }
+          },
+          "specialEffect": {
+            "type": "string",
+            "nullable": true
+          },
+          "lootSource": {
+            "oneOf": [
+              {
+                "type": "string",
+                "description": "Dungeon code",
+                "example": "FLOOD"
+              },
+              {
+                "$ref": "#/components/schemas/RaidBossLootSourceDto"
+              }
+            ]
+          },
+          "slot": {
+            "type": "string",
+            "enum": ["OFFHAND"]
+          },
+          "offhandType": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/OffhandType"
+              }
+            ]
+          },
+          "mainStats": {
+            "type": "array",
+            "description": "Only when the off-hand has a main stat",
+            "items": {
+              "$ref": "#/components/schemas/MainStat"
+            }
+          }
+        },
+        "required": [
+          "itemId",
+          "name",
+          "imgId",
+          "secondaryStats",
+          "specialEffect",
+          "lootSource",
+          "slot",
+          "offhandType"
+        ]
+      },
+      "Role": {
+        "type": "string",
+        "enum": ["TANK", "HEALER", "DPS_MELEE", "DPS_RANGED"]
+      },
+      "TrinketItemDto": {
+        "type": "object",
+        "properties": {
+          "itemId": {
+            "type": "number",
+            "description": "Blizzard item ID",
+            "example": 268283
+          },
+          "name": {
+            "type": "string",
+            "example": "Festerbloom Crown"
+          },
+          "imgId": {
+            "type": "string",
+            "description": "ImageKit key of the icon: images/icons/<imgId>.jpg",
+            "example": "268283"
+          },
+          "secondaryStats": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SecondaryStat"
+            }
+          },
+          "specialEffect": {
+            "type": "string",
+            "nullable": true
+          },
+          "lootSource": {
+            "oneOf": [
+              {
+                "type": "string",
+                "description": "Dungeon code",
+                "example": "FLOOD"
+              },
+              {
+                "$ref": "#/components/schemas/RaidBossLootSourceDto"
+              }
+            ]
+          },
+          "slot": {
+            "type": "string",
+            "enum": ["TRINKET"]
+          },
+          "roles": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Role"
+            }
+          },
+          "mainStats": {
+            "type": "array",
+            "description": "Empty for trinkets without a main stat",
+            "items": {
+              "$ref": "#/components/schemas/MainStat"
+            }
+          }
+        },
+        "required": [
+          "itemId",
+          "name",
+          "imgId",
+          "secondaryStats",
+          "specialEffect",
+          "lootSource",
+          "slot",
+          "roles",
+          "mainStats"
+        ]
+      },
+      "MiscSlot": {
+        "type": "string",
+        "enum": ["NECK", "FINGER", "BACK"]
+      },
+      "MiscItemDto": {
+        "type": "object",
+        "properties": {
+          "itemId": {
+            "type": "number",
+            "description": "Blizzard item ID",
+            "example": 268283
+          },
+          "name": {
+            "type": "string",
+            "example": "Festerbloom Crown"
+          },
+          "imgId": {
+            "type": "string",
+            "description": "ImageKit key of the icon: images/icons/<imgId>.jpg",
+            "example": "268283"
+          },
+          "secondaryStats": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SecondaryStat"
+            }
+          },
+          "specialEffect": {
+            "type": "string",
+            "nullable": true
+          },
+          "lootSource": {
+            "oneOf": [
+              {
+                "type": "string",
+                "description": "Dungeon code",
+                "example": "FLOOD"
+              },
+              {
+                "$ref": "#/components/schemas/RaidBossLootSourceDto"
+              }
+            ]
+          },
+          "slot": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/MiscSlot"
+              }
+            ]
+          }
+        },
+        "required": [
+          "itemId",
+          "name",
+          "imgId",
+          "secondaryStats",
+          "specialEffect",
+          "lootSource",
+          "slot"
+        ]
+      },
+      "RaidBossLootSourceDto": {
+        "type": "object",
+        "properties": {
+          "raid": {
+            "type": "string",
+            "description": "Raid code",
+            "example": "KTX"
+          },
+          "bossName": {
+            "type": "string",
+            "description": "Raid boss code",
+            "example": "KITHIX"
+          }
+        },
+        "required": ["raid", "bossName"]
       },
       "MetaDto": {
         "type": "object",
@@ -382,38 +845,6 @@
           "status",
           "instances"
         ]
-      },
-      "Role": {
-        "type": "string",
-        "enum": ["TANK", "HEALER", "DPS_MELEE", "DPS_RANGED"]
-      },
-      "MainStat": {
-        "type": "string",
-        "enum": ["STR", "AGI", "INT"]
-      },
-      "WeaponType": {
-        "type": "string",
-        "enum": [
-          "DAGGER",
-          "FIST",
-          "AXE1H",
-          "MACE1H",
-          "SWORD1H",
-          "WARGLAIVE",
-          "WAND",
-          "POLEARM",
-          "STAFF",
-          "AXE2H",
-          "MACE2H",
-          "SWORD2H",
-          "BOW",
-          "CROSSBOW",
-          "GUN"
-        ]
-      },
-      "OffhandType": {
-        "type": "string",
-        "enum": ["SHIELD", "OFFHAND"]
       },
       "SpecDto": {
         "type": "object",
