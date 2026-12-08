@@ -13,6 +13,8 @@ export default defineConfig({
   schema: 'prisma/schema.prisma',
   migrations: {
     path: 'prisma/migrations',
+    // One-off seed of the legacy frontend data: `npx prisma db seed`.
+    seed: 'ts-node --transpile-only scripts/seed/seed-legacy.ts',
   },
   datasource: {
     url: process.env.DATABASE_URL,

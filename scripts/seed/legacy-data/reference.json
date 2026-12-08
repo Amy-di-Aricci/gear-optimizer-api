@@ -1,0 +1,900 @@
+{
+  "frontendCommit": "18d618feedd42dcc3faa4a516dd98ebbe4f96bf8",
+  "specs": {
+    "PROT_W": {
+      "characterSpecName": "PROT_W",
+      "characterClass": "WARRIOR",
+      "role": "TANK",
+      "mainStat": "STR",
+      "weaponTypes": [
+        "SWORD1H",
+        "AXE1H",
+        "MACE1H"
+      ],
+      "offhandTypes": [
+        "SHIELD"
+      ]
+    },
+    "FURY": {
+      "characterSpecName": "FURY",
+      "characterClass": "WARRIOR",
+      "role": "DPS_MELEE",
+      "mainStat": "STR",
+      "weaponTypes": [
+        "AXE1H",
+        "AXE2H",
+        "SWORD1H",
+        "SWORD2H",
+        "MACE1H",
+        "MACE2H"
+      ]
+    },
+    "ARMS": {
+      "characterSpecName": "ARMS",
+      "characterClass": "WARRIOR",
+      "role": "DPS_MELEE",
+      "mainStat": "STR",
+      "weaponTypes": [
+        "SWORD2H",
+        "AXE2H",
+        "MACE2H"
+      ]
+    },
+    "PROT_P": {
+      "characterSpecName": "PROT_P",
+      "characterClass": "PALADIN",
+      "role": "TANK",
+      "mainStat": "STR",
+      "weaponTypes": [
+        "MACE1H",
+        "SWORD1H",
+        "AXE1H"
+      ],
+      "offhandTypes": [
+        "SHIELD"
+      ]
+    },
+    "HOLY_PALADIN": {
+      "characterSpecName": "HOLY_PALADIN",
+      "characterClass": "PALADIN",
+      "role": "HEALER",
+      "mainStat": "INT",
+      "weaponTypes": [
+        "MACE1H",
+        "SWORD1H"
+      ],
+      "offhandTypes": [
+        "SHIELD"
+      ]
+    },
+    "RETRI": {
+      "characterSpecName": "RETRI",
+      "characterClass": "PALADIN",
+      "role": "DPS_MELEE",
+      "mainStat": "STR",
+      "weaponTypes": [
+        "AXE2H",
+        "MACE2H",
+        "SWORD2H",
+        "POLEARM"
+      ]
+    },
+    "BM": {
+      "characterSpecName": "BM",
+      "characterClass": "HUNTER",
+      "role": "DPS_RANGED",
+      "mainStat": "AGI",
+      "weaponTypes": [
+        "BOW",
+        "CROSSBOW",
+        "GUN"
+      ]
+    },
+    "MM": {
+      "characterSpecName": "MM",
+      "characterClass": "HUNTER",
+      "role": "DPS_RANGED",
+      "mainStat": "AGI",
+      "weaponTypes": [
+        "BOW",
+        "CROSSBOW",
+        "GUN"
+      ]
+    },
+    "SURVI": {
+      "characterSpecName": "SURVI",
+      "characterClass": "HUNTER",
+      "role": "DPS_MELEE",
+      "mainStat": "AGI",
+      "weaponTypes": [
+        "POLEARM",
+        "STAFF"
+      ]
+    },
+    "ASSA": {
+      "characterSpecName": "ASSA",
+      "characterClass": "ROGUE",
+      "role": "DPS_MELEE",
+      "mainStat": "AGI",
+      "weaponTypes": [
+        "DAGGER"
+      ]
+    },
+    "OUTLAW": {
+      "characterSpecName": "OUTLAW",
+      "characterClass": "ROGUE",
+      "role": "DPS_MELEE",
+      "mainStat": "AGI",
+      "weaponTypes": [
+        "SWORD1H",
+        "MACE1H",
+        "AXE1H",
+        "FIST",
+        "DAGGER"
+      ]
+    },
+    "SUB": {
+      "characterSpecName": "SUB",
+      "characterClass": "ROGUE",
+      "role": "DPS_MELEE",
+      "mainStat": "AGI",
+      "weaponTypes": [
+        "DAGGER"
+      ]
+    },
+    "HOLY_PRIEST": {
+      "characterSpecName": "HOLY_PRIEST",
+      "characterClass": "PRIEST",
+      "role": "HEALER",
+      "mainStat": "INT",
+      "weaponTypes": [
+        "MACE1H",
+        "DAGGER",
+        "WAND",
+        "STAFF"
+      ],
+      "offhandTypes": [
+        "OFFHAND"
+      ]
+    },
+    "DISCI": {
+      "characterSpecName": "DISCI",
+      "characterClass": "PRIEST",
+      "role": "HEALER",
+      "mainStat": "INT",
+      "weaponTypes": [
+        "MACE1H",
+        "DAGGER",
+        "WAND",
+        "STAFF"
+      ],
+      "offhandTypes": [
+        "OFFHAND"
+      ]
+    },
+    "SHADOW": {
+      "characterSpecName": "SHADOW",
+      "characterClass": "PRIEST",
+      "role": "DPS_RANGED",
+      "mainStat": "INT",
+      "weaponTypes": [
+        "MACE1H",
+        "DAGGER",
+        "WAND",
+        "STAFF"
+      ],
+      "offhandTypes": [
+        "OFFHAND"
+      ]
+    },
+    "UNHOLY": {
+      "characterSpecName": "UNHOLY",
+      "characterClass": "DEATH_KNIGHT",
+      "role": "DPS_MELEE",
+      "mainStat": "STR",
+      "weaponTypes": [
+        "AXE2H",
+        "MACE2H",
+        "SWORD2H",
+        "POLEARM"
+      ]
+    },
+    "BLOOD": {
+      "characterSpecName": "BLOOD",
+      "characterClass": "DEATH_KNIGHT",
+      "role": "TANK",
+      "mainStat": "STR",
+      "weaponTypes": [
+        "AXE2H",
+        "MACE2H",
+        "SWORD2H",
+        "POLEARM"
+      ]
+    },
+    "FROST_DK": {
+      "characterSpecName": "FROST_DK",
+      "characterClass": "DEATH_KNIGHT",
+      "role": "DPS_MELEE",
+      "mainStat": "STR",
+      "weaponTypes": [
+        "AXE1H",
+        "SWORD1H",
+        "MACE1H"
+      ]
+    },
+    "RESTO_S": {
+      "characterSpecName": "RESTO_S",
+      "characterClass": "SHAMAN",
+      "role": "HEALER",
+      "mainStat": "INT",
+      "weaponTypes": [
+        "MACE1H",
+        "AXE1H",
+        "STAFF",
+        "DAGGER"
+      ],
+      "offhandTypes": [
+        "OFFHAND",
+        "SHIELD"
+      ]
+    },
+    "ELE": {
+      "characterSpecName": "ELE",
+      "characterClass": "SHAMAN",
+      "role": "DPS_RANGED",
+      "mainStat": "INT",
+      "weaponTypes": [
+        "MACE1H",
+        "AXE1H",
+        "STAFF",
+        "DAGGER"
+      ],
+      "offhandTypes": [
+        "OFFHAND",
+        "SHIELD"
+      ]
+    },
+    "ENCH": {
+      "characterSpecName": "ENCH",
+      "characterClass": "SHAMAN",
+      "role": "DPS_MELEE",
+      "mainStat": "AGI",
+      "weaponTypes": [
+        "MACE1H",
+        "AXE1H",
+        "FIST"
+      ]
+    },
+    "FROST_M": {
+      "characterSpecName": "FROST_M",
+      "characterClass": "MAGE",
+      "role": "DPS_RANGED",
+      "mainStat": "INT",
+      "weaponTypes": [
+        "STAFF",
+        "DAGGER",
+        "WAND",
+        "SWORD1H"
+      ],
+      "offhandTypes": [
+        "OFFHAND"
+      ]
+    },
+    "FIRE": {
+      "characterSpecName": "FIRE",
+      "characterClass": "MAGE",
+      "role": "DPS_RANGED",
+      "mainStat": "INT",
+      "weaponTypes": [
+        "STAFF",
+        "DAGGER",
+        "WAND",
+        "SWORD1H"
+      ],
+      "offhandTypes": [
+        "OFFHAND"
+      ]
+    },
+    "ARCANE": {
+      "characterSpecName": "ARCANE",
+      "characterClass": "MAGE",
+      "role": "DPS_RANGED",
+      "mainStat": "INT",
+      "weaponTypes": [
+        "STAFF",
+        "DAGGER",
+        "WAND",
+        "SWORD1H"
+      ],
+      "offhandTypes": [
+        "OFFHAND"
+      ]
+    },
+    "DESTRO": {
+      "characterSpecName": "DESTRO",
+      "characterClass": "WARLOCK",
+      "role": "DPS_RANGED",
+      "mainStat": "INT",
+      "weaponTypes": [
+        "STAFF",
+        "DAGGER",
+        "SWORD1H",
+        "WAND"
+      ],
+      "offhandTypes": [
+        "OFFHAND"
+      ]
+    },
+    "DEMO": {
+      "characterSpecName": "DEMO",
+      "characterClass": "WARLOCK",
+      "role": "DPS_RANGED",
+      "mainStat": "INT",
+      "weaponTypes": [
+        "STAFF",
+        "DAGGER",
+        "SWORD1H",
+        "WAND"
+      ],
+      "offhandTypes": [
+        "OFFHAND"
+      ]
+    },
+    "AFFLI": {
+      "characterSpecName": "AFFLI",
+      "characterClass": "WARLOCK",
+      "role": "DPS_RANGED",
+      "mainStat": "INT",
+      "weaponTypes": [
+        "STAFF",
+        "DAGGER",
+        "SWORD1H",
+        "WAND"
+      ],
+      "offhandTypes": [
+        "OFFHAND"
+      ]
+    },
+    "MIST": {
+      "characterSpecName": "MIST",
+      "characterClass": "MONK",
+      "role": "HEALER",
+      "mainStat": "INT",
+      "weaponTypes": [
+        "STAFF",
+        "MACE1H",
+        "SWORD1H"
+      ]
+    },
+    "WW": {
+      "characterSpecName": "WW",
+      "characterClass": "MONK",
+      "role": "DPS_MELEE",
+      "mainStat": "AGI",
+      "weaponTypes": [
+        "SWORD1H",
+        "AXE1H",
+        "MACE1H",
+        "FIST"
+      ]
+    },
+    "BREW": {
+      "characterSpecName": "BREW",
+      "characterClass": "MONK",
+      "role": "TANK",
+      "mainStat": "AGI",
+      "weaponTypes": [
+        "STAFF",
+        "POLEARM"
+      ]
+    },
+    "RESTO_D": {
+      "characterSpecName": "RESTO_D",
+      "characterClass": "DRUID",
+      "role": "HEALER",
+      "mainStat": "INT",
+      "weaponTypes": [
+        "STAFF",
+        "MACE1H",
+        "DAGGER"
+      ]
+    },
+    "FERAL": {
+      "characterSpecName": "FERAL",
+      "characterClass": "DRUID",
+      "role": "DPS_MELEE",
+      "mainStat": "AGI",
+      "weaponTypes": [
+        "POLEARM",
+        "FIST",
+        "STAFF"
+      ]
+    },
+    "BALANCE": {
+      "characterSpecName": "BALANCE",
+      "characterClass": "DRUID",
+      "role": "DPS_RANGED",
+      "mainStat": "INT",
+      "weaponTypes": [
+        "STAFF",
+        "MACE1H",
+        "DAGGER"
+      ]
+    },
+    "GUARDIAN": {
+      "characterSpecName": "GUARDIAN",
+      "characterClass": "DRUID",
+      "role": "TANK",
+      "mainStat": "AGI",
+      "weaponTypes": [
+        "POLEARM",
+        "STAFF"
+      ]
+    },
+    "VENG": {
+      "characterSpecName": "VENG",
+      "characterClass": "DEMON_HUNTER",
+      "role": "TANK",
+      "mainStat": "AGI",
+      "weaponTypes": [
+        "WARGLAIVE",
+        "SWORD1H",
+        "AXE1H",
+        "FIST"
+      ]
+    },
+    "HAVOC": {
+      "characterSpecName": "HAVOC",
+      "characterClass": "DEMON_HUNTER",
+      "role": "DPS_MELEE",
+      "mainStat": "AGI",
+      "weaponTypes": [
+        "WARGLAIVE",
+        "SWORD1H",
+        "AXE1H",
+        "FIST"
+      ]
+    },
+    "DEVOURER": {
+      "characterSpecName": "DEVOURER",
+      "characterClass": "DEMON_HUNTER",
+      "role": "DPS_RANGED",
+      "mainStat": "INT",
+      "weaponTypes": [
+        "WARGLAIVE",
+        "SWORD1H",
+        "AXE1H",
+        "FIST"
+      ]
+    },
+    "AUG": {
+      "characterSpecName": "AUG",
+      "characterClass": "EVOKER",
+      "role": "DPS_RANGED",
+      "mainStat": "INT",
+      "weaponTypes": [
+        "STAFF",
+        "SWORD1H",
+        "MACE1H",
+        "DAGGER"
+      ]
+    },
+    "DEVA": {
+      "characterSpecName": "DEVA",
+      "characterClass": "EVOKER",
+      "role": "DPS_RANGED",
+      "mainStat": "INT",
+      "weaponTypes": [
+        "STAFF",
+        "SWORD1H",
+        "MACE1H",
+        "DAGGER"
+      ]
+    },
+    "PRESERV": {
+      "characterSpecName": "PRESERV",
+      "characterClass": "EVOKER",
+      "role": "HEALER",
+      "mainStat": "INT",
+      "weaponTypes": [
+        "STAFF",
+        "SWORD1H",
+        "MACE1H",
+        "DAGGER"
+      ]
+    }
+  },
+  "seasons": {
+    "TWWS3": {
+      "expansion": "TWW",
+      "seasonShortName": "Season 3",
+      "seasonTierName": "Tier 34 - Manaforge Omega"
+    },
+    "MNS1": {
+      "seasonShortName": "Season 1",
+      "expansion": "MN",
+      "seasonTierName": "Tier 35 - Dreamrift, Voidspire, March on Quel'Danas"
+    },
+    "MNS2": {
+      "expansion": "MN",
+      "seasonShortName": "Season 2",
+      "seasonTierName": "Tier 36 - The Venomous Abyss"
+    }
+  },
+  "seasonImages": {
+    "TWWS3": "manaforge_omega",
+    "MNS1": "march_queldanas",
+    "MNS2": "venomous_abyss"
+  },
+  "seasonDungeons": {
+    "TWWS3": [
+      "ARA",
+      "DAWN",
+      "FLOOD",
+      "PSF",
+      "HOA",
+      "STREETS",
+      "GAMBIT"
+    ],
+    "MNS1": [
+      "AA",
+      "MC",
+      "MT",
+      "NPX",
+      "WS",
+      "POS",
+      "SEAT",
+      "SR"
+    ],
+    "MNS2": [
+      "AOF",
+      "MR",
+      "DON",
+      "TBV",
+      "VA",
+      "KR",
+      "RLP",
+      "TOS"
+    ]
+  },
+  "seasonRaids": {
+    "TWWS3": [
+      "MFO"
+    ],
+    "MNS1": [
+      "DR",
+      "VS",
+      "MQD",
+      "SF"
+    ],
+    "MNS2": [
+      "TVA",
+      "TG",
+      "KTX"
+    ]
+  },
+  "expansionNames": {
+    "TWW": "The War Within",
+    "MN": "Midnight"
+  },
+  "expansionImages": {
+    "TWW": "war_within_key_art",
+    "MN": "midnight_key_art"
+  },
+  "expansionSlimImages": {
+    "TWW": "war_within_key_art_slim",
+    "MN": "midnight_key_art_slim"
+  },
+  "dungeonNames": {
+    "DFC": "Darkflame Cleft",
+    "ML": "The MOTHERLODE!!",
+    "WORK": "Operation: Mechagon - Workshop",
+    "FLOOD": "Operation: Floodgate",
+    "ROOK": "The Rookery",
+    "TOP": "Theater of Pain",
+    "BREW": "Cinderbrew Meadery",
+    "PSF": "Priory of the Sacred Flame",
+    "HOA": "Halls of Atonement",
+    "ARA": "Ara-Kara, City of Echoes",
+    "DAWN": "The Dawnbreaker",
+    "ECO": "Eco-Dome Al'dani",
+    "STREETS": "Tazavesh - Streets of Wonder",
+    "GAMBIT": "Tazavesh - So'leah's Gambit",
+    "MT": "Magister's Terrace",
+    "MC": "Maisara Caverns",
+    "AA": "Algeth'ar Academy",
+    "NPX": "Nexus-Point Xenas",
+    "POS": "Pit of Saron",
+    "SEAT": "Seat of the Triumvirate",
+    "SR": "Skyreach",
+    "WS": "Windrunner Spire",
+    "AOF": "Altar of Fangs",
+    "DON": "Den of Nalorakk",
+    "MR": "Murder Row",
+    "TBV": "The Blinding Vale",
+    "VA": "Voidscar Arena",
+    "KR": "King's Rest",
+    "RLP": "Ruby Life Pools",
+    "TOS": "Temple of Sethraliss"
+  },
+  "dungeonImages": {
+    "DFC": "darkflame_cleft",
+    "ML": "motherlode",
+    "WORK": "mechagon",
+    "FLOOD": "operation_floodgate",
+    "ROOK": "rookery",
+    "TOP": "theater_of_pain",
+    "BREW": "cinderbrew_meadery",
+    "PSF": "priory_of_sacred_flame",
+    "HOA": "halls_of_atonement",
+    "ARA": "ara_kara",
+    "DAWN": "dawnbreaker",
+    "ECO": "eco_dome_aldani",
+    "STREETS": "tazavesh",
+    "GAMBIT": "tazavesh",
+    "MT": "magisters_terrace",
+    "MC": "maisara_caverns",
+    "AA": "algethar_academy",
+    "NPX": "nexus_point_xenas",
+    "POS": "pit_of_saron",
+    "SEAT": "seat_of_triumvirate",
+    "SR": "skyreach",
+    "WS": "windrunner_spire",
+    "AOF": "altar_of_fangs",
+    "DON": "den_of_nalorakk",
+    "MR": "murder_row",
+    "TBV": "blinding_vale",
+    "VA": "voidscar_arena",
+    "KR": "kings_rest",
+    "RLP": "ruby_life_pools",
+    "TOS": "temple_of_sethraliss"
+  },
+  "raidNames": {
+    "NP": "Nerub-ar Palace",
+    "LOU": "Liberation of Undermine",
+    "MFO": "Manaforge Omega",
+    "DR": "The Dreamrift",
+    "VS": "The Voidspire",
+    "MQD": "March on Quel'Danas",
+    "TG": "The Tidebound Grotto",
+    "TVA": "The Venomous Abyss",
+    "SF": "Sporefall",
+    "KTX": "The Unbinding of Kith'ix"
+  },
+  "raidImages": {
+    "NP": "",
+    "LOU": "",
+    "MFO": "manaforge_omega",
+    "DR": "dreamrift",
+    "VS": "voidspire",
+    "MQD": "march_queldanas",
+    "TG": "tidebound_grotto",
+    "TVA": "venomous_abyss",
+    "SF": "sporefall",
+    "KTX": "unbinding_kithix"
+  },
+  "raidBosses": {
+    "VEXIE": {
+      "bossName": "VEXIE",
+      "raid": "LOU"
+    },
+    "CAULDRON": {
+      "bossName": "CAULDRON",
+      "raid": "LOU"
+    },
+    "RIK": {
+      "bossName": "RIK",
+      "raid": "LOU"
+    },
+    "STIX": {
+      "bossName": "STIX",
+      "raid": "LOU"
+    },
+    "SPROCKET": {
+      "bossName": "SPROCKET",
+      "raid": "LOU"
+    },
+    "BANDIT": {
+      "bossName": "BANDIT",
+      "raid": "LOU"
+    },
+    "MUG_ZEE": {
+      "bossName": "MUG_ZEE",
+      "raid": "LOU"
+    },
+    "GALLYWIX": {
+      "bossName": "GALLYWIX",
+      "raid": "LOU"
+    },
+    "PLEXUS": {
+      "bossName": "PLEXUS",
+      "raid": "MFO"
+    },
+    "LOOMITHAR": {
+      "bossName": "LOOMITHAR",
+      "raid": "MFO"
+    },
+    "NAAZINDHRI": {
+      "bossName": "NAAZINDHRI",
+      "raid": "MFO"
+    },
+    "ARAZ": {
+      "bossName": "ARAZ",
+      "raid": "MFO"
+    },
+    "SOUL_HUNTERS": {
+      "bossName": "SOUL_HUNTERS",
+      "raid": "MFO"
+    },
+    "FRACTILLUS": {
+      "bossName": "FRACTILLUS",
+      "raid": "MFO"
+    },
+    "NEXUS_KING": {
+      "bossName": "NEXUS_KING",
+      "raid": "MFO"
+    },
+    "DIMENSIUS": {
+      "bossName": "DIMENSIUS",
+      "raid": "MFO"
+    },
+    "ULGRAX": {
+      "bossName": "ULGRAX",
+      "raid": "NP"
+    },
+    "BLOOD_HORROR": {
+      "bossName": "BLOOD_HORROR",
+      "raid": "NP"
+    },
+    "SIKRAN": {
+      "bossName": "SIKRAN",
+      "raid": "NP"
+    },
+    "RASHANAN": {
+      "bossName": "RASHANAN",
+      "raid": "NP"
+    },
+    "BROODTWISTER": {
+      "bossName": "BROODTWISTER",
+      "raid": "NP"
+    },
+    "KYVEZA": {
+      "bossName": "KYVEZA",
+      "raid": "NP"
+    },
+    "SILKEN_COURT": {
+      "bossName": "SILKEN_COURT",
+      "raid": "NP"
+    },
+    "ANSUREK": {
+      "bossName": "ANSUREK",
+      "raid": "NP"
+    },
+    "CHIMAERUS": {
+      "bossName": "CHIMAERUS",
+      "raid": "DR"
+    },
+    "AVERZIAN": {
+      "bossName": "AVERZIAN",
+      "raid": "VS"
+    },
+    "VORASIUS": {
+      "bossName": "VORASIUS",
+      "raid": "VS"
+    },
+    "FALLEN_SALHADAAR": {
+      "bossName": "FALLEN_SALHADAAR",
+      "raid": "VS"
+    },
+    "VAELGOR": {
+      "bossName": "VAELGOR",
+      "raid": "VS"
+    },
+    "LIGHT_VANGUARD": {
+      "bossName": "LIGHT_VANGUARD",
+      "raid": "VS"
+    },
+    "CROWN_COSMOS": {
+      "bossName": "CROWN_COSMOS",
+      "raid": "VS"
+    },
+    "BELOREN": {
+      "bossName": "BELOREN",
+      "raid": "MQD"
+    },
+    "MIDNIGHT_FALLS": {
+      "bossName": "MIDNIGHT_FALLS",
+      "raid": "MQD"
+    },
+    "NYMRISSA": {
+      "bossName": "NYMRISSA",
+      "raid": "TG"
+    },
+    "NEKZALI": {
+      "bossName": "NEKZALI",
+      "raid": "TVA"
+    },
+    "ENTOMBED_SENTINELS": {
+      "bossName": "ENTOMBED_SENTINELS",
+      "raid": "TVA"
+    },
+    "VASHNIK": {
+      "bossName": "VASHNIK",
+      "raid": "TVA"
+    },
+    "LOST_EXPLORERS": {
+      "bossName": "LOST_EXPLORERS",
+      "raid": "TVA"
+    },
+    "SSZORAK": {
+      "bossName": "SSZORAK",
+      "raid": "TVA"
+    },
+    "TWIN_FANGS": {
+      "bossName": "TWIN_FANGS",
+      "raid": "TVA"
+    },
+    "COILED_ALTAR": {
+      "bossName": "COILED_ALTAR",
+      "raid": "TVA"
+    },
+    "ULATEK": {
+      "bossName": "ULATEK",
+      "raid": "TVA"
+    },
+    "ROTMIRE": {
+      "bossName": "ROTMIRE",
+      "raid": "SF"
+    },
+    "KITHIX": {
+      "bossName": "KITHIX",
+      "raid": "KTX"
+    }
+  },
+  "bossNames": {
+    "VEXIE": "Vexie and the Geargrinders",
+    "CAULDRON": "Cauldron of Carnage",
+    "RIK": "Rik Reverb",
+    "STIX": "Stix Bunkjunker",
+    "SPROCKET": "Sprocketmonger Lockenstock",
+    "BANDIT": "The One-Armed Bandit",
+    "MUG_ZEE": "Mug'Zee, Heads of Security",
+    "GALLYWIX": "Chrome King Gallywix",
+    "PLEXUS": "Plexus Sentinel",
+    "LOOMITHAR": "Loom'ithar",
+    "NAAZINDHRI": "Soulbinder Naazindhri",
+    "ARAZ": "Forgeweaver Araz",
+    "SOUL_HUNTERS": "The Soul Hunters",
+    "FRACTILLUS": "Fractillus",
+    "NEXUS_KING": "Nexus-King Salhadaar",
+    "DIMENSIUS": "Dimensius, the All-Devouring",
+    "ULGRAX": "Ulgrax the Devourer",
+    "BLOOD_HORROR": "The Bloodbound Horror",
+    "SIKRAN": "Sikran, Captain of the Sureki",
+    "RASHANAN": "Rasha'nan",
+    "BROODTWISTER": "Broodtwister Ovi'nax",
+    "KYVEZA": "Nexus-Princess Ky'veza",
+    "SILKEN_COURT": "The Silken Court",
+    "ANSUREK": "Queen Ansurek",
+    "CHIMAERUS": "Chimaerus the Undreamt God",
+    "AVERZIAN": "Imperator Averzian",
+    "VORASIUS": "Vorasius",
+    "FALLEN_SALHADAAR": "Fallen-King Salhadaar",
+    "VAELGOR": "Vaelgor & Ezzorak",
+    "LIGHT_VANGUARD": "Lightblinded Vanguard",
+    "CROWN_COSMOS": "Crown of the Cosmos",
+    "BELOREN": "Belo'ren, Child of Al'ar",
+    "MIDNIGHT_FALLS": "Midnight Falls",
+    "NYMRISSA": "Nymrissa Wavecaller",
+    "NEKZALI": "Nek'zali the Soulcoiler",
+    "ENTOMBED_SENTINELS": "Entombed Sentinels",
+    "VASHNIK": "Vashnik the Malignant",
+    "LOST_EXPLORERS": "The Lost Explorers",
+    "SSZORAK": "Sszorak",
+    "TWIN_FANGS": "The Twin Fangs",
+    "COILED_ALTAR": "The Coiled Altar",
+    "ULATEK": "Ula'tek",
+    "ROTMIRE": "Rotmire",
+    "KITHIX": "Kith'ix"
+  }
+}
