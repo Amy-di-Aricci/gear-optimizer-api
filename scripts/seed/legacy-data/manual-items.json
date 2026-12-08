@@ -1,0 +1,1634 @@
+[
+  {
+    "name": "Geezle's Coercive Volt-Ohmmeter",
+    "itemId": 234493,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "HASTE",
+      "VERS"
+    ],
+    "specialEffect": null,
+    "lootSource": "FLOOD",
+    "imgId": "234493",
+    "weaponType": "DAGGER",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Sonic Ka-BOOM!-erang",
+    "itemId": 234491,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "CRIT",
+      "HASTE"
+    ],
+    "specialEffect": null,
+    "lootSource": "FLOOD",
+    "imgId": "234491",
+    "weaponType": "WARGLAIVE",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Keeza's 'B.' B.B.B.F.G",
+    "itemId": 234492,
+    "slot": "TWOHAND",
+    "secondaryStats": [
+      "CRIT",
+      "HASTE"
+    ],
+    "specialEffect": null,
+    "lootSource": "FLOOD",
+    "imgId": "234492",
+    "weaponType": "GUN",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Hand of Beledar",
+    "itemId": 221122,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "CRIT",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": "PSF",
+    "imgId": "221122",
+    "weaponType": "MACE1H",
+    "mainStats": [
+      "INT"
+    ]
+  },
+  {
+    "name": "Starforged Seraph's Mace",
+    "itemId": 221128,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "CRIT",
+      "VERS"
+    ],
+    "specialEffect": null,
+    "lootSource": "PSF",
+    "imgId": "221128",
+    "weaponType": "MACE1H",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Stoneguardian's Morningstar",
+    "itemId": 178834,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "CRIT",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": "HOA",
+    "imgId": "178834",
+    "weaponType": "MACE1H",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Blade of Grievous Harm",
+    "itemId": 185824,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "CRIT",
+      "HASTE"
+    ],
+    "specialEffect": null,
+    "lootSource": "STREETS",
+    "imgId": "185824",
+    "weaponType": "SWORD1H",
+    "mainStats": [
+      "STR"
+    ]
+  },
+  {
+    "name": "Interrogator's Flensing Blade",
+    "itemId": 185780,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "CRIT",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": "STREETS",
+    "imgId": "185780",
+    "weaponType": "SWORD1H",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Fang of Alcruux",
+    "itemId": 185777,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "HASTE",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": "STREETS",
+    "imgId": "185777",
+    "weaponType": "DAGGER",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Gluttonous Rondel",
+    "itemId": 185821,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "CRIT",
+      "VERS"
+    ],
+    "specialEffect": null,
+    "lootSource": "STREETS",
+    "imgId": "185821",
+    "weaponType": "DAGGER",
+    "mainStats": [
+      "INT"
+    ]
+  },
+  {
+    "name": "Yasahm the Riftbreaker",
+    "itemId": 185783,
+    "slot": "TWOHAND",
+    "secondaryStats": [
+      "HASTE",
+      "VERS"
+    ],
+    "specialEffect": "Equip: Your damaging critical strikes grant you a stack of Preternatural Charge. When you reach 5 stacks of Preternatural Charge, your next critical strike will consume all stacks to tear open a rift near your target, inflicting 29 Arcane damage.",
+    "lootSource": "STREETS",
+    "imgId": "185783",
+    "weaponType": "CROSSBOW",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Acoustically Alluring Censer",
+    "itemId": 185812,
+    "slot": "OFFHAND",
+    "secondaryStats": [
+      "CRIT",
+      "VERS"
+    ],
+    "specialEffect": null,
+    "lootSource": "STREETS",
+    "imgId": "185812",
+    "offhandType": "OFFHAND",
+    "mainStats": [
+      "INT"
+    ]
+  },
+  {
+    "name": "First Fist of the So Cartel",
+    "itemId": 185778,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "CRIT",
+      "HASTE"
+    ],
+    "specialEffect": null,
+    "lootSource": "STREETS",
+    "imgId": "185778",
+    "weaponType": "FIST",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Fatebreaker, Destroyer of Futures",
+    "itemId": 185823,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "VERS",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": "GAMBIT",
+    "imgId": "185823",
+    "weaponType": "MACE1H",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Timetwister Tulwar",
+    "itemId": 185841,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "VERS",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": "GAMBIT",
+    "imgId": "185841",
+    "weaponType": "SWORD1H",
+    "mainStats": [
+      "INT"
+    ]
+  },
+  {
+    "name": "Event Horizon's Edge",
+    "itemId": 185819,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "HASTE",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": "GAMBIT",
+    "imgId": "185819",
+    "weaponType": "WARGLAIVE",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Overclocked Plexhammer",
+    "itemId": 237736,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "CRIT",
+      "VERS"
+    ],
+    "specialEffect": null,
+    "lootSource": {
+      "bossName": "PLEXUS",
+      "raid": "MFO"
+    },
+    "imgId": "237736",
+    "weaponType": "MACE1H",
+    "mainStats": [
+      "INT"
+    ]
+  },
+  {
+    "name": "Factory-Issue Plexhammer",
+    "itemId": 237813,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "HASTE",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": {
+      "bossName": "PLEXUS",
+      "raid": "MFO"
+    },
+    "imgId": "237813",
+    "weaponType": "MACE1H",
+    "mainStats": [
+      "STR"
+    ]
+  },
+  {
+    "name": "Prodigious Gene Splicer",
+    "itemId": 237729,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "VERS",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": {
+      "bossName": "LOOMITHAR",
+      "raid": "MFO"
+    },
+    "imgId": "237729",
+    "weaponType": "DAGGER",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Piercing Strandbow",
+    "itemId": 237732,
+    "slot": "TWOHAND",
+    "secondaryStats": [
+      "CRIT",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": {
+      "bossName": "LOOMITHAR",
+      "raid": "MFO"
+    },
+    "imgId": "237732",
+    "weaponType": "BOW",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Unbound Training Claws",
+    "itemId": 237738,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "HASTE",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": {
+      "bossName": "NAAZINDHRI",
+      "raid": "MFO"
+    },
+    "imgId": "237738",
+    "weaponType": "FIST",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Iris of the Dark Beyond",
+    "itemId": 237724,
+    "slot": "OFFHAND",
+    "secondaryStats": [
+      "CRIT",
+      "HASTE"
+    ],
+    "specialEffect": null,
+    "lootSource": {
+      "bossName": "ARAZ",
+      "raid": "MFO"
+    },
+    "imgId": "237724",
+    "offhandType": "OFFHAND",
+    "mainStats": [
+      "INT"
+    ]
+  },
+  {
+    "name": "Collapsing Phaseblades",
+    "itemId": 237727,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "CRIT",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": {
+      "bossName": "SOUL_HUNTERS",
+      "raid": "MFO"
+    },
+    "imgId": "237727",
+    "weaponType": "WARGLAIVE",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Voidglass Kris",
+    "itemId": 237728,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "CRIT",
+      "MASTERY"
+    ],
+    "specialEffect": "Equip: Your spells have a chance to conjure voidglass shards, slicing enemies for 223218 Cosmic damage or orbiting allies to absorb 594502 damage for up to 20 sec.",
+    "lootSource": {
+      "bossName": "FRACTILLUS",
+      "raid": "MFO"
+    },
+    "imgId": "237728",
+    "weaponType": "DAGGER",
+    "mainStats": [
+      "INT"
+    ]
+  },
+  {
+    "name": "Lacerated Current Caster",
+    "itemId": 237733,
+    "slot": "TWOHAND",
+    "secondaryStats": [
+      "CRIT",
+      "HASTE"
+    ],
+    "specialEffect": null,
+    "lootSource": {
+      "bossName": "FRACTILLUS",
+      "raid": "MFO"
+    },
+    "imgId": "237733",
+    "weaponType": "CROSSBOW",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Fractillus' Last Breath",
+    "itemId": 237742,
+    "slot": "OFFHAND",
+    "secondaryStats": [
+      "HASTE",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": {
+      "bossName": "FRACTILLUS",
+      "raid": "MFO"
+    },
+    "imgId": "237742",
+    "offhandType": "OFFHAND",
+    "mainStats": [
+      "INT"
+    ]
+  },
+  {
+    "name": "Voidglass Sovereign's Blade",
+    "itemId": 237735,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "CRIT",
+      "HASTE"
+    ],
+    "specialEffect": "Equip: Your spells have a chance to conjure voidglass shards, slicing enemies for 223218 Cosmic damage or orbiting allies to absorb 594502 damage for up to 20 sec.",
+    "lootSource": {
+      "bossName": "NEXUS_KING",
+      "raid": "MFO"
+    },
+    "imgId": "237735",
+    "weaponType": "SWORD1H",
+    "mainStats": [
+      "INT"
+    ]
+  },
+  {
+    "name": "Oath-Breaker's Recompense",
+    "itemId": 237734,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "CRIT",
+      "HASTE"
+    ],
+    "specialEffect": null,
+    "lootSource": {
+      "bossName": "NEXUS_KING",
+      "raid": "MFO"
+    },
+    "imgId": "237734",
+    "weaponType": "AXE1H",
+    "mainStats": [
+      "STR"
+    ]
+  },
+  {
+    "name": "Vengeful Netherspike",
+    "itemId": 237740,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "CRIT",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": {
+      "bossName": "NEXUS_KING",
+      "raid": "MFO"
+    },
+    "imgId": "237740",
+    "weaponType": "DAGGER",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Ergospheric Cudgel",
+    "itemId": 237731,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "HASTE",
+      "VERS"
+    ],
+    "specialEffect": null,
+    "lootSource": {
+      "bossName": "DIMENSIUS",
+      "raid": "MFO"
+    },
+    "imgId": "237731",
+    "weaponType": "MACE1H",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Nathrian Reliquary",
+    "itemId": 246284,
+    "slot": "OFFHAND",
+    "secondaryStats": [
+      "HASTE",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": "HOA",
+    "imgId": "246284",
+    "offhandType": "OFFHAND"
+  },
+  {
+    "name": "Unceremonious Bloodletter",
+    "itemId": 221165,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "CRIT",
+      "HASTE"
+    ],
+    "specialEffect": null,
+    "lootSource": "ARA",
+    "imgId": "221165",
+    "weaponType": "DAGGER",
+    "mainStats": [
+      "INT"
+    ]
+  },
+  {
+    "name": "Arachnoid Soulcleaver",
+    "itemId": 221150,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "CRIT",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": "ARA",
+    "imgId": "221150",
+    "weaponType": "SWORD1H",
+    "mainStats": [
+      "INT"
+    ]
+  },
+  {
+    "name": "Parson's Ornamented Blade",
+    "itemId": 221138,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "VERS",
+      "CRIT"
+    ],
+    "specialEffect": null,
+    "lootSource": "DAWN",
+    "imgId": "221138",
+    "weaponType": "DAGGER",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Overflowing Umbral Pail",
+    "itemId": 221132,
+    "slot": "OFFHAND",
+    "secondaryStats": [
+      "CRIT",
+      "VERS"
+    ],
+    "specialEffect": null,
+    "lootSource": "DAWN",
+    "imgId": "221132",
+    "offhandType": "OFFHAND"
+  },
+  {
+    "name": "Shipwrecker's Bludgeon",
+    "itemId": 221145,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "CRIT",
+      "HASTE"
+    ],
+    "specialEffect": null,
+    "lootSource": "DAWN",
+    "imgId": "221145",
+    "weaponType": "MACE1H",
+    "mainStats": [
+      "STR"
+    ]
+  },
+  {
+    "name": "Zephyrous Sail Carver",
+    "itemId": 221144,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "CRIT",
+      "VERS"
+    ],
+    "specialEffect": null,
+    "lootSource": "DAWN",
+    "imgId": "221144",
+    "weaponType": "SWORD1H",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Recurved Hull Impaler",
+    "itemId": 221143,
+    "slot": "TWOHAND",
+    "secondaryStats": [
+      "HASTE",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": "DAWN",
+    "imgId": "221143",
+    "weaponType": "CROSSBOW",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Swarmite's Frenzied Pedicel",
+    "itemId": 242464,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "CRIT",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": "ECO",
+    "imgId": "242464",
+    "weaponType": "WAND",
+    "mainStats": [
+      "INT"
+    ]
+  },
+  {
+    "name": "Mandibular Bonewhacker",
+    "itemId": 242470,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "HASTE",
+      "VERS"
+    ],
+    "specialEffect": null,
+    "lootSource": "ECO",
+    "imgId": "242470",
+    "weaponType": "MACE1H",
+    "mainStats": [
+      "STR"
+    ]
+  },
+  {
+    "name": "Taah'bat's Desert Carbine",
+    "itemId": 242476,
+    "slot": "TWOHAND",
+    "secondaryStats": [
+      "CRIT",
+      "VERS"
+    ],
+    "specialEffect": null,
+    "lootSource": "ECO",
+    "imgId": "242476",
+    "weaponType": "GUN",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Soul-Scribe's Tabiqa Dagger",
+    "itemId": 242484,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "VERS",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": "ECO",
+    "imgId": "242484",
+    "weaponType": "DAGGER",
+    "mainStats": [
+      "INT"
+    ]
+  },
+  {
+    "name": "Resolute Runeglaive",
+    "itemId": 251106,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "VERS",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": "MT",
+    "imgId": "251106",
+    "weaponType": "WARGLAIVE",
+    "mainStats": [
+      "AGI",
+      "INT"
+    ]
+  },
+  {
+    "name": "Splitshroud Stinger",
+    "itemId": 251111,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "CRIT",
+      "HASTE"
+    ],
+    "specialEffect": null,
+    "lootSource": "MT",
+    "imgId": "251111",
+    "weaponType": "DAGGER",
+    "mainStats": [
+      "INT"
+    ]
+  },
+  {
+    "name": "Shadowslash Slicer",
+    "itemId": 251122,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "HASTE",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": "MT",
+    "imgId": "251122",
+    "weaponType": "SWORD1H",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Defiant Defender's Drape",
+    "itemId": 260312,
+    "slot": "BACK",
+    "secondaryStats": [
+      "CRIT",
+      "HASTE"
+    ],
+    "specialEffect": null,
+    "lootSource": "MT",
+    "imgId": "260312"
+  },
+  {
+    "name": "Ceremonial Hexblade",
+    "itemId": 251178,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "CRIT",
+      "HASTE"
+    ],
+    "specialEffect": null,
+    "lootSource": "MC",
+    "imgId": "251178",
+    "weaponType": "DAGGER",
+    "mainStats": [
+      "INT"
+    ]
+  },
+  {
+    "name": "Soulblight Cleaver",
+    "itemId": 251175,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "CRIT",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": "MC",
+    "imgId": "251175",
+    "weaponType": "AXE1H",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Deceiver's Rotbow",
+    "itemId": 251174,
+    "slot": "TWOHAND",
+    "secondaryStats": [
+      "HASTE",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": "MC",
+    "imgId": "251174",
+    "weaponType": "BOW",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Berserker's Hexclaws",
+    "itemId": 251163,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "CRIT",
+      "VERS"
+    ],
+    "specialEffect": null,
+    "lootSource": "MC",
+    "imgId": "251163",
+    "weaponType": "FIST",
+    "mainStats": [
+      "INT"
+    ]
+  },
+  {
+    "name": "Soulhunter's Mask",
+    "itemId": 251161,
+    "slot": "BACK",
+    "secondaryStats": [
+      "CRIT",
+      "VERS"
+    ],
+    "specialEffect": null,
+    "lootSource": "MC",
+    "imgId": "251161"
+  },
+  {
+    "name": "Dreadflail Bludgeon",
+    "itemId": 251207,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "CRIT",
+      "VERS"
+    ],
+    "specialEffect": null,
+    "lootSource": "NPX",
+    "imgId": "251207",
+    "weaponType": "MACE1H",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Radiant Slicer",
+    "itemId": 251212,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "HASTE",
+      "VERS"
+    ],
+    "specialEffect": null,
+    "lootSource": "NPX",
+    "imgId": "251212",
+    "weaponType": "DAGGER",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Hurricane's Heart",
+    "itemId": 251095,
+    "slot": "TWOHAND",
+    "secondaryStats": [
+      "CRIT",
+      "HASTE"
+    ],
+    "specialEffect": null,
+    "lootSource": "WS",
+    "imgId": "251095",
+    "weaponType": "BOW",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Sigil of the Restless Heart",
+    "itemId": 251094,
+    "slot": "OFFHAND",
+    "secondaryStats": [
+      "CRIT",
+      "VERS"
+    ],
+    "specialEffect": null,
+    "lootSource": "WS",
+    "imgId": "251094",
+    "offhandType": "OFFHAND",
+    "mainStats": [
+      "INT"
+    ]
+  },
+  {
+    "name": "Warworn Cleaver",
+    "itemId": 251088,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "CRIT",
+      "VERS"
+    ],
+    "specialEffect": null,
+    "lootSource": "WS",
+    "imgId": "251088",
+    "weaponType": "AXE1H",
+    "mainStats": [
+      "STR"
+    ]
+  },
+  {
+    "name": "Excavating Cudgel",
+    "itemId": 251083,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "CRIT",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": "WS",
+    "imgId": "251083",
+    "weaponType": "MACE1H",
+    "mainStats": [
+      "INT"
+    ]
+  },
+  {
+    "name": "Spellbane Cutlass",
+    "itemId": 193711,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "HASTE",
+      "VERS"
+    ],
+    "specialEffect": null,
+    "lootSource": "AA",
+    "imgId": "193711",
+    "weaponType": "SWORD1H",
+    "mainStats": [
+      "STR"
+    ]
+  },
+  {
+    "name": "Mystakria's Harvester",
+    "itemId": 193717,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "CRIT",
+      "VERS"
+    ],
+    "specialEffect": null,
+    "lootSource": "AA",
+    "imgId": "193717",
+    "weaponType": "WARGLAIVE",
+    "mainStats": [
+      "AGI",
+      "INT"
+    ]
+  },
+  {
+    "name": "Spellboon Saber",
+    "itemId": 193710,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "HASTE",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": "AA",
+    "imgId": "193710",
+    "weaponType": "SWORD1H",
+    "mainStats": [
+      "INT"
+    ]
+  },
+  {
+    "name": "Vexamus' Expulsion Rod",
+    "itemId": 193709,
+    "slot": "OFFHAND",
+    "secondaryStats": [
+      "CRIT",
+      "HASTE"
+    ],
+    "specialEffect": null,
+    "lootSource": "AA",
+    "imgId": "193709",
+    "offhandType": "OFFHAND",
+    "mainStats": [
+      "INT"
+    ]
+  },
+  {
+    "name": "Potion-Stained Cloak",
+    "itemId": 193712,
+    "slot": "BACK",
+    "secondaryStats": [
+      "HASTE",
+      "VERS"
+    ],
+    "specialEffect": null,
+    "lootSource": "AA",
+    "imgId": "193712"
+  },
+  {
+    "name": "Surgeon's Needle",
+    "itemId": 50227,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "CRIT",
+      "VERS"
+    ],
+    "specialEffect": null,
+    "lootSource": "POS",
+    "imgId": "50227",
+    "weaponType": "DAGGER",
+    "mainStats": [
+      "INT"
+    ]
+  },
+  {
+    "name": "Krick's Beetle Stabber",
+    "itemId": 49807,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "CRIT",
+      "HASTE"
+    ],
+    "specialEffect": null,
+    "lootSource": "POS",
+    "imgId": "49807",
+    "weaponType": "DAGGER",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Rimebane Rifle",
+    "itemId": 49813,
+    "slot": "TWOHAND",
+    "secondaryStats": [
+      "HASTE",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": "POS",
+    "imgId": "49813",
+    "weaponType": "GUN",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Cloak of the Fallen Cardinal",
+    "itemId": 49823,
+    "slot": "BACK",
+    "secondaryStats": [
+      "CRIT",
+      "VERS"
+    ],
+    "specialEffect": null,
+    "lootSource": "POS",
+    "imgId": "49823"
+  },
+  {
+    "name": "Scepter of the Endless Night",
+    "itemId": 258525,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "CRIT",
+      "HASTE"
+    ],
+    "specialEffect": null,
+    "lootSource": "SEAT",
+    "imgId": "258525",
+    "weaponType": "MACE1H",
+    "mainStats": [
+      "INT"
+    ]
+  },
+  {
+    "name": "Grips of the Dark Viceroy",
+    "itemId": 258524,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "VERS",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": "SEAT",
+    "imgId": "258524",
+    "weaponType": "FIST",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Blazing Sunclaws",
+    "itemId": 258438,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "HASTE",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": "SR",
+    "imgId": "258438",
+    "weaponType": "FIST",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Arcanic of the High Sage",
+    "itemId": 258050,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "HASTE",
+      "CRIT"
+    ],
+    "specialEffect": null,
+    "lootSource": "SR",
+    "imgId": "258050",
+    "weaponType": "FIST",
+    "mainStats": [
+      "INT"
+    ]
+  },
+  {
+    "name": "Edge of the Burning Sun",
+    "itemId": 258436,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "HASTE",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": "SR",
+    "imgId": "258436",
+    "weaponType": "DAGGER",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Stormshaper's Crossbow",
+    "itemId": 258412,
+    "slot": "TWOHAND",
+    "secondaryStats": [
+      "VERS",
+      "CRIT"
+    ],
+    "specialEffect": null,
+    "lootSource": "SR",
+    "imgId": "258412",
+    "weaponType": "CROSSBOW",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Rukhran's Solar Reliquary",
+    "itemId": 258472,
+    "slot": "OFFHAND",
+    "secondaryStats": [
+      "HASTE",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": "SR",
+    "offhandType": "OFFHAND",
+    "imgId": "258472"
+  },
+  {
+    "name": "Wand of Saprish's Gaze",
+    "itemId": 258516,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "VERS",
+      "CRIT"
+    ],
+    "specialEffect": null,
+    "lootSource": "SEAT",
+    "imgId": "258516",
+    "weaponType": "WAND",
+    "mainStats": [
+      "INT"
+    ]
+  },
+  {
+    "name": "Nezhar's Netherclaw",
+    "itemId": 258523,
+    "slot": "OFFHAND",
+    "secondaryStats": [
+      "MASTERY",
+      "CRIT"
+    ],
+    "specialEffect": null,
+    "lootSource": "SEAT",
+    "imgId": "258523",
+    "offhandType": "OFFHAND"
+  },
+  {
+    "name": "Skybreaker's Blade",
+    "itemId": 258218,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "MASTERY",
+      "CRIT"
+    ],
+    "specialEffect": null,
+    "lootSource": "SR",
+    "imgId": "258218",
+    "weaponType": "SWORD1H",
+    "mainStats": [
+      "INT"
+    ]
+  },
+  {
+    "name": "Beakbreaker Scimitar",
+    "itemId": 258048,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "VERS",
+      "CRIT"
+    ],
+    "specialEffect": null,
+    "lootSource": "SR",
+    "imgId": "258048",
+    "weaponType": "SWORD1H",
+    "mainStats": [
+      "STR"
+    ]
+  },
+  {
+    "name": "Clutchmates' Caress",
+    "itemId": 249287,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "HASTE",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": {
+      "bossName": "VAELGOR",
+      "raid": "VS"
+    },
+    "imgId": "249287",
+    "weaponType": "MACE1H",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Emblazoned Sunglaive",
+    "itemId": 249280,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "CRIT",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": {
+      "bossName": "VAELGOR",
+      "raid": "VS"
+    },
+    "imgId": "249280",
+    "weaponType": "WARGLAIVE",
+    "mainStats": [
+      "AGI",
+      "INT"
+    ]
+  },
+  {
+    "name": "Blade of the Blind Verdict",
+    "itemId": 249294,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "HASTE",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": {
+      "bossName": "LIGHT_VANGUARD",
+      "raid": "VS"
+    },
+    "imgId": "249294",
+    "weaponType": "SWORD1H",
+    "mainStats": [
+      "INT"
+    ]
+  },
+  {
+    "name": "Arator's Swift Remembrance",
+    "itemId": 260423,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "HASTE",
+      "CRIT"
+    ],
+    "specialEffect": null,
+    "lootSource": {
+      "bossName": "CROWN_COSMOS",
+      "raid": "VS"
+    },
+    "imgId": "260423",
+    "weaponType": "SWORD1H",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Turalyon's False Echo",
+    "itemId": 249295,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "HASTE",
+      "CRIT"
+    ],
+    "specialEffect": null,
+    "lootSource": {
+      "bossName": "CROWN_COSMOS",
+      "raid": "VS"
+    },
+    "imgId": "249295",
+    "weaponType": "MACE1H",
+    "mainStats": [
+      "STR"
+    ]
+  },
+  {
+    "name": "Ranger-Captain's Lethal Recurve",
+    "itemId": 249288,
+    "slot": "TWOHAND",
+    "secondaryStats": [
+      "HASTE",
+      "CRIT"
+    ],
+    "specialEffect": null,
+    "lootSource": {
+      "bossName": "CROWN_COSMOS",
+      "raid": "VS"
+    },
+    "imgId": "249288",
+    "weaponType": "BOW",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Belo'ren's Swift Talon",
+    "itemId": 249284,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "MASTERY",
+      "CRIT"
+    ],
+    "specialEffect": null,
+    "lootSource": {
+      "bossName": "BELOREN",
+      "raid": "MQD"
+    },
+    "imgId": "249284",
+    "weaponType": "DAGGER",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Belo'melorn, the Shattered Talon",
+    "itemId": 249283,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "MASTERY",
+      "HASTE"
+    ],
+    "specialEffect": null,
+    "lootSource": {
+      "bossName": "BELOREN",
+      "raid": "MQD"
+    },
+    "imgId": "249283",
+    "weaponType": "DAGGER",
+    "mainStats": [
+      "INT"
+    ]
+  },
+  {
+    "name": "Lightless Lament",
+    "itemId": 260408,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "CRIT"
+    ],
+    "specialEffect": "Dealing damage has a high chance to unleash a Heaven's Glaive, dealing 57 Cosmic damage split between nearby enemies. Damage increased by 30% per additional enemy, up to 150%",
+    "lootSource": "SEAT",
+    "imgId": "260408",
+    "weaponType": "WARGLAIVE",
+    "mainStats": [
+      "INT",
+      "AGI"
+    ]
+  },
+  {
+    "name": "Hungering Victory",
+    "itemId": 249925,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "MASTERY",
+      "VERS"
+    ],
+    "specialEffect": null,
+    "lootSource": {
+      "bossName": "VORASIUS",
+      "raid": "VS"
+    },
+    "imgId": "249925",
+    "weaponType": "DAGGER",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Grimoire of the Eternal Light",
+    "itemId": 249276,
+    "slot": "OFFHAND",
+    "secondaryStats": [
+      "CRIT",
+      "HASTE"
+    ],
+    "specialEffect": null,
+    "lootSource": {
+      "bossName": "VORASIUS",
+      "raid": "VS"
+    },
+    "imgId": "249276",
+    "offhandType": "OFFHAND",
+    "mainStats": [
+      "INT"
+    ]
+  },
+  {
+    "name": "Blade of the Final Twilight",
+    "itemId": 249281,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "MASTERY",
+      "CRIT"
+    ],
+    "specialEffect": null,
+    "lootSource": {
+      "bossName": "FALLEN_SALHADAAR",
+      "raid": "VS"
+    },
+    "imgId": "249281",
+    "weaponType": "SWORD1H",
+    "mainStats": [
+      "STR"
+    ]
+  },
+  {
+    "name": "Tormentor's Bladed Fists",
+    "itemId": 249298,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "HASTE",
+      "VERS"
+    ],
+    "specialEffect": null,
+    "lootSource": {
+      "bossName": "FALLEN_SALHADAAR",
+      "raid": "VS"
+    },
+    "imgId": "249298",
+    "weaponType": "FIST",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Draconic Nullcape",
+    "itemId": 249370,
+    "slot": "BACK",
+    "secondaryStats": [
+      "HASTE",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": {
+      "bossName": "VAELGOR",
+      "raid": "VS"
+    },
+    "imgId": "249370"
+  },
+  {
+    "name": "Rigid Scale Greatcloak",
+    "itemId": 258575,
+    "slot": "BACK",
+    "secondaryStats": [
+      "CRIT",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": "SR",
+    "imgId": "258575"
+  },
+  {
+    "name": "Tome of Alnscorned Regret",
+    "itemId": 249922,
+    "slot": "OFFHAND",
+    "secondaryStats": [
+      "HASTE",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": {
+      "bossName": "CHIMAERUS",
+      "raid": "DR"
+    },
+    "offhandType": "OFFHAND",
+    "imgId": "249922"
+  },
+  {
+    "name": "Weight of Command",
+    "itemId": 249293,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "CRIT",
+      "VERS"
+    ],
+    "specialEffect": null,
+    "lootSource": {
+      "bossName": "AVERZIAN",
+      "raid": "VS"
+    },
+    "weaponType": "MACE1H",
+    "imgId": "249293",
+    "mainStats": [
+      "INT"
+    ]
+  },
+  {
+    "name": "Imperator's Banner",
+    "itemId": 249335,
+    "slot": "BACK",
+    "secondaryStats": [
+      "CRIT",
+      "VERS"
+    ],
+    "specialEffect": null,
+    "lootSource": {
+      "bossName": "AVERZIAN",
+      "raid": "VS"
+    },
+    "imgId": "249335"
+  },
+  {
+    "name": "Sunstrike Rifle",
+    "itemId": 249279,
+    "slot": "TWOHAND",
+    "secondaryStats": [
+      "HASTE",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": {
+      "bossName": "AVERZIAN",
+      "raid": "VS"
+    },
+    "imgId": "249279",
+    "weaponType": "GUN",
+    "mainStats": [
+      "AGI"
+    ]
+  },
+  {
+    "name": "Refuelling Orb",
+    "itemId": 250246,
+    "slot": "TRINKET",
+    "secondaryStats": [],
+    "specialEffect": null,
+    "lootSource": "MT",
+    "imgId": "250246",
+    "mainStats": [
+      "INT"
+    ],
+    "roles": [
+      "HEALER"
+    ]
+  },
+  {
+    "name": "Malfeasance Mallet",
+    "itemId": 251100,
+    "slot": "MAINHAND",
+    "secondaryStats": [
+      "HASTE",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": "MT",
+    "imgId": "251100",
+    "weaponType": "MACE1H",
+    "mainStats": [
+      "STR"
+    ]
+  },
+  {
+    "name": "Fluxweave Cloak",
+    "itemId": 251206,
+    "slot": "BACK",
+    "secondaryStats": [
+      "VERS",
+      "MASTERY"
+    ],
+    "specialEffect": null,
+    "lootSource": "NPX",
+    "imgId": "251206"
+  }
+]

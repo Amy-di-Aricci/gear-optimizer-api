@@ -118,18 +118,23 @@ Wishlists:
 
 ## Seeding from the legacy frontend data (phase 1)
 
-The one-off seed reads `gear-store.json`, `manual_items.ts` and `globals/*.ts` from the frontend. The legacy item data was reviewed against Wowhead and corrected at the source before seeding (weapon slots and types, a duplicated item ID), so it satisfies every constraint above. Mapping:
+The one-off seed (`scripts/seed/`) loads the frontend's `gear-store.json`, `manual_items.ts` and `globals/*.ts`. It doesn't read the frontend repo directly: `npm run seed:export -- <frontend checkout>` writes that data to JSON in `scripts/seed/legacy-data/` (with the frontend commit it came from), and `npx prisma db seed` loads those files. Re-export when the frontend data changes before the switch, and review the diff. Blizzard class and spec IDs and display names aren't in the frontend data; they're hand-written in `scripts/seed/blizzard-ids.ts`, and the seed fails if a frontend spec has no entry there (or vice versa).
+
+The legacy item data was reviewed against Wowhead and corrected at the source before seeding (weapon slots and types, a duplicated item ID, and `armorType` removed from six cloaks and a trinket), so it satisfies every constraint above. Mapping:
 
 | Legacy | Database |
 | --- | --- |
 | `itemId`, `name`, `imgId` | `item.id`, `item.name`, `item.img_id` (legacy icon names were replaced by item IDs in the frontend data before seeding) |
 | `lootSource: "FLOOD"` (dungeon code) | `item_source` of type `DUNGEON` for instance `FLOOD` |
 | `lootSource: { raid, bossName }` | `item_source` of type `RAID` for raid boss `bossName` (in raid `raid`) |
-| `slot`, `weaponType`, `armorType`, `offhandType`, `mainStats`, `secondaryStats`, `roles`, `specialEffect` | same-named columns; missing lists become `{}` |
+| `slot`, `weaponType`, `armorType`, `offhandType`, `mainStats`, `secondaryStats`, `roles`, `specialEffect` | same-named columns; missing lists become `{}` (armor has no `mainStats`; the frontend derives them from the armor type) |
+| the whole legacy record | `item.source_payload` |
+| dungeons, raids, raid bosses (`globals/lootSources.ts`) | `instance` and `raid_boss` rows, each dungeon and boss with its `item_source`; bosses numbered (`sort_order`) in the order the frontend lists them; no Blizzard journal or encounter IDs yet |
+| seasons and rotations (`globals/seasons.ts`) | `expansion`, `season`, `season_instance`; `MNS2` (the frontend's default season) is current; level caps (80, 90) are hand-written |
 | `miscType` | dropped |
 | items from `gear-store.json` / `manual_items.ts` | `imported_from` = `PRE_RELEASE` / `MANUAL`; the phase 2 retail re-check confirms them |
 
-The seed runs in one transaction: a row that breaks a constraint aborts it with that row's item ID, rather than seeding partial data.
+The seed runs in one transaction: a row that breaks a constraint aborts it with that row's item ID, rather than seeding partial data. It also bumps `data_version`. It only fills an **empty** database and refuses to run if any game data exists, so it can never overwrite staging or production data. To re-seed a local database, run `npx prisma migrate reset` and then `npx prisma db seed`.
 
 ## Rules enforced by the API
 

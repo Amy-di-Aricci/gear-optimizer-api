@@ -24,6 +24,7 @@ cp .env.example .env                                           # then replace CH
 cp .env.test.example .env.test                                 # same
 npm run db:generate
 npm run db:migrate
+npm run db:seed                       # loads the game data into the empty dev database
 npm run start:dev
 ```
 
@@ -41,6 +42,8 @@ npm run db:migrate -- --name <change>   # creates and applies a migration on the
 ```
 
 Staging and production migrations run only from CI (`prisma migrate deploy`).
+
+`npm run db:seed` loads the legacy game data (about 900 items) into an empty database and refuses to run otherwise. To start over locally: `npx prisma migrate reset`, then `npm run db:seed`. See [data model](docs/data-model.md#seeding-from-the-legacy-frontend-data-phase-1).
 
 ### Tests and checks
 
