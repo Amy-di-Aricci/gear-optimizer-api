@@ -1,4 +1,6 @@
 // Prisma schema. Game data models arrive in phase 1 (see docs/data-model.md).
+// Prisma names are camelCase; @map / @@map give the snake_case names used in
+// the docs and in SQL.
 
 generator client {
   provider            = "prisma-client"
@@ -9,4 +11,82 @@ generator client {
 
 datasource db {
   provider = "postgresql"
+}
+
+// ───────────── Game vocabulary (Postgres enums) ─────────────
+// Changes about once per expansion and drives UI logic, so it lives in enums,
+// not rows (docs/data-model.md). Values match the frontend's enums.
+
+enum Role {
+  TANK
+  HEALER
+  DPS_MELEE
+  DPS_RANGED
+
+  @@map("role")
+}
+
+enum MainStat {
+  STR
+  AGI
+  INT
+
+  @@map("main_stat")
+}
+
+enum WeaponType {
+  DAGGER
+  FIST
+  AXE1H
+  MACE1H
+  SWORD1H
+  WARGLAIVE
+  WAND
+  POLEARM
+  STAFF
+  AXE2H
+  MACE2H
+  SWORD2H
+  BOW
+  CROSSBOW
+  GUN
+
+  @@map("weapon_type")
+}
+
+enum OffhandType {
+  SHIELD
+  OFFHAND
+
+  @@map("offhand_type")
+}
+
+// ───────────── Classes and specs ─────────────
+
+model CharacterClass {
+  id              Int    @id @default(autoincrement())
+  name            String @unique @db.VarChar(64)
+  // Blizzard playable class ID (e.g. 11 = Druid), for character sync.
+  blizzardClassId Int    @unique @map("blizzard_class_id")
+  specs           Spec[]
+
+  @@map("character_class")
+}
+
+model Spec {
+  id             Int            @id @default(autoincrement())
+  // Blizzard playable specialization ID (e.g. 102 = Balance).
+  blizzardSpecId Int            @unique @map("blizzard_spec_id")
+  classId        Int            @map("class_id")
+  characterClass CharacterClass @relation(fields: [classId], references: [id])
+  name           String         @db.VarChar(64)
+  role           Role
+  mainStat       MainStat       @map("main_stat")
+  weaponTypes    WeaponType[]   @map("weapon_types")
+  // Empty for specs that can't use an off-hand.
+  offhandTypes   OffhandType[]  @map("offhand_types")
+
+  // Spec names repeat across classes (Holy, Frost, Restoration), never within one.
+  @@unique([classId, name])
+  @@map("spec")
 }
