@@ -1,6 +1,6 @@
 # API
 
-Status: draft · Last updated: 2026-10-12 · Part of the [backend migration plan](overview.md)
+Status: draft · Last updated: 2026-12-08 · Part of the [backend migration plan](overview.md)
 
 ## API outline
 
@@ -10,6 +10,8 @@ Public (no auth). Visitors don't call these directly: they read the [static snap
 - `GET /api/seasons/:code`: season with its instances and raid bosses
 - `GET /api/seasons/:code/items`: **all items for the season in one response** (a few hundred rows, tens of KB gzipped). The frontend keeps filtering on the client: it's instant for the user.
 - `GET /api/specs`: classes and specs
+
+Built so far (2026-12-08): `meta`, `expansions`, `seasons`, `seasons/:code`, `seasons/:code/items` and `specs`. Until the [snapshot build token](security.md#snapshot-build-token) and the trusted proxy land, they are `@Public()` and open to anyone. Their responses use only codes and Blizzard IDs as identifiers, never database IDs, because those differ between databases. Specs are identified by `blizzardSpecId`; the frontend's own codes (`PROT_W`, …) aren't stored, so the frontend maps by Blizzard spec ID. `seasons/:code` returns the season with its rotation: dungeons, then raids with their bosses in encounter order. A malformed code gets `400`, an unknown one `404`. Every API response carries `Cache-Control: no-store`, set globally in `app.setup.ts`. The in-memory cache keyed by `data_version` (see [inside the API](#inside-the-api)) is not built yet: only builds call these routes, so it can wait until it's measured.
 
 ### Item response shape
 
@@ -30,7 +32,7 @@ Items keep the shape of today's `gear-store.json`, so the frontend's filtering a
 }
 ```
 
-Fields that don't apply to the item's slot are left out, as today. `lootSource` is built from `item_source` using instance and raid boss codes. The OpenAPI spec models the item as a union per slot group, like the frontend's `TWowItem`.
+Fields that don't apply to the item's slot are left out, as today. Weapons and trinkets always have `mainStats` (empty on some trinkets); off-hands have it only when they carry a main stat. `miscType` from the legacy data isn't stored, so it isn't returned. Items are ordered by `itemId`. An e2e test checks, for every seeded season, that the response equals the legacy `gear-store.json` items of that season's rotation. `lootSource` is built from `item_source` using instance and raid boss codes. The OpenAPI spec models the item as a union per slot group, like the frontend's `TWowItem`.
 
 Auth: `GET /api/auth/{provider}` → provider → `GET /api/auth/{provider}/callback`, `POST /api/auth/logout`, `GET /api/me`. Providers arrive in two steps, see [login rollout](#login-rollout).
 

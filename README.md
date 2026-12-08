@@ -29,7 +29,8 @@ npm run start:dev
 ```
 
 - Health check: http://localhost:3000/api/health
-- Swagger UI (development only): http://localhost:3000/api/docs
+- Swagger UI (development only): http://localhost:3000/api/docs, where you can call every endpoint with **Try it out**
+- Public game data: `/api/meta`, `/api/expansions`, `/api/seasons`, `/api/seasons/MNS2`, `/api/seasons/MNS2/items`, `/api/specs` (see [API outline](docs/api.md#api-outline))
 
 The API boots without a database; only routes that query it need `DATABASE_URL`.
 
