@@ -61,6 +61,90 @@ enum OffhandType {
   @@map("offhand_type")
 }
 
+enum InstanceType {
+  DUNGEON
+  RAID
+
+  @@map("instance_type")
+}
+
+enum SeasonStatus {
+  ACTIVE
+  FROZEN
+
+  @@map("season_status")
+}
+
+// ───────────── Expansions, seasons and instances ─────────────
+// The loot table doesn't depend on the season: a season is a rotation of
+// instances (season_instance). Codes are stable natural keys used by imports.
+
+model Expansion {
+  id           Int      @id @default(autoincrement())
+  code         String   @unique @db.VarChar(16)
+  name         String   @db.VarChar(128)
+  imageKey     String?  @map("image_key") @db.VarChar(255)
+  slimImageKey String?  @map("slim_image_key") @db.VarChar(255)
+  sortOrder    Int      @map("sort_order")
+  // Character level cap, e.g. 90.
+  maxLevel     Int      @map("max_level")
+  seasons      Season[]
+
+  @@map("expansion")
+}
+
+// Hand-written in the migration: at most one current season (partial unique
+// index), a current season can't be FROZEN, ends_at > starts_at.
+model Season {
+  id          Int              @id @default(autoincrement())
+  code        String           @unique @db.VarChar(16)
+  expansionId Int              @map("expansion_id")
+  expansion   Expansion        @relation(fields: [expansionId], references: [id])
+  shortName   String           @map("short_name") @db.VarChar(64)
+  tierName    String?          @map("tier_name") @db.VarChar(128)
+  imageKey    String?          @map("image_key") @db.VarChar(255)
+  startsAt    DateTime?        @map("starts_at") @db.Timestamptz
+  endsAt      DateTime?        @map("ends_at") @db.Timestamptz
+  isCurrent   Boolean          @default(false) @map("is_current")
+  status      SeasonStatus     @default(ACTIVE)
+  // Optional scheduled freeze, set by an editor.
+  freezeAt    DateTime?        @map("freeze_at") @db.Timestamptz
+  instances   SeasonInstance[]
+
+  @@map("season")
+}
+
+model Instance {
+  id                Int              @id @default(autoincrement())
+  code              String           @unique @db.VarChar(16)
+  type              InstanceType
+  name              String           @db.VarChar(128)
+  shortName         String?          @map("short_name") @db.VarChar(64)
+  blizzardJournalId Int?             @unique @map("blizzard_journal_id")
+  imageKey          String?          @map("image_key") @db.VarChar(255)
+  seasons           SeasonInstance[]
+
+  @@map("instance")
+}
+
+model SeasonInstance {
+  seasonId   Int      @map("season_id")
+  season     Season   @relation(fields: [seasonId], references: [id])
+  instanceId Int      @map("instance_id")
+  instance   Instance @relation(fields: [instanceId], references: [id])
+
+  @@id([seasonId, instanceId])
+  @@map("season_instance")
+}
+
+// Single row (id = 1, CHECK in the migration), bumped on every publish.
+model DataVersion {
+  id      Int    @id @default(1)
+  version BigInt @default(0)
+
+  @@map("data_version")
+}
+
 // ───────────── Classes and specs ─────────────
 
 model CharacterClass {
