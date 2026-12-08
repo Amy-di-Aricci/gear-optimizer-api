@@ -61,6 +61,54 @@ enum OffhandType {
   @@map("offhand_type")
 }
 
+enum ItemSlot {
+  HEAD
+  NECK
+  SHOULDER
+  BACK
+  CHEST
+  WRIST
+  HANDS
+  WAIST
+  LEGS
+  FEET
+  FINGER
+  TRINKET
+  MAINHAND
+  OFFHAND
+  TWOHAND
+
+  @@map("item_slot")
+}
+
+enum ArmorType {
+  CLOTH
+  LEATHER
+  MAIL
+  PLATE
+
+  @@map("armor_type")
+}
+
+enum SecondaryStat {
+  CRIT
+  HASTE
+  VERS
+  MASTERY
+
+  @@map("secondary_stat")
+}
+
+// Where an item's data came from, so editors can see which items still need
+// checking against retail data (docs/data-import.md).
+enum ImportedFrom {
+  PRE_RELEASE
+  RETAIL
+  MANUAL
+
+  @@map("imported_from")
+}
+
 enum InstanceType {
   DUNGEON
   RAID
@@ -123,7 +171,12 @@ model Instance {
   blizzardJournalId Int?             @unique @map("blizzard_journal_id")
   imageKey          String?          @map("image_key") @db.VarChar(255)
   seasons           SeasonInstance[]
+  raidBosses        RaidBoss[]
+  itemSource        ItemSource?
 
+  // Target of the composite FKs from raid_boss and item_source, which pin
+  // the instance's type.
+  @@unique([id, type])
   @@map("instance")
 }
 
@@ -143,6 +196,71 @@ model DataVersion {
   version BigInt @default(0)
 
   @@map("data_version")
+}
+
+model RaidBoss {
+  id                  Int          @id @default(autoincrement())
+  instanceId          Int          @map("instance_id")
+  // Always RAID (CHECK in the migration): with the composite FK below, a boss
+  // can only belong to a raid.
+  instanceType        InstanceType @default(RAID) @map("instance_type")
+  instance            Instance     @relation(fields: [instanceId, instanceType], references: [id, type])
+  code                String       @unique @db.VarChar(32)
+  name                String       @db.VarChar(128)
+  blizzardEncounterId Int?         @unique @map("blizzard_encounter_id")
+  sortOrder           Int          @map("sort_order")
+  itemSource          ItemSource?
+
+  @@map("raid_boss")
+}
+
+// One row per loot source: a dungeon or a raid boss, never both (CHECK in
+// the migration). instance_type mirrors raid_boss.instance_type: it is always
+// DUNGEON when instance_id is set, so the composite FK stops a dungeon source
+// from pointing at a raid. (Prisma can't build an optional relation over
+// (instance_id, type), because type is required.)
+model ItemSource {
+  id           Int           @id @default(autoincrement())
+  type         InstanceType
+  instanceId   Int?          @unique @map("instance_id")
+  instanceType InstanceType? @map("instance_type")
+  instance     Instance?     @relation(fields: [instanceId, instanceType], references: [id, type], onDelete: Restrict)
+  raidBossId   Int?          @unique @map("raid_boss_id")
+  raidBoss     RaidBoss?     @relation(fields: [raidBossId], references: [id], onDelete: Restrict)
+  items        Item[]
+
+  // Redundant with instance_id @unique, but Prisma needs the relation's
+  // fields to be unique together for a one-to-one relation.
+  @@unique([instanceId, instanceType])
+  @@map("item_source")
+}
+
+// One table for every item kind. CHECKs in the migration tie armor_type,
+// weapon_type and offhand_type to the slot, and roles to trinkets
+// (docs/data-model.md#game-data). The API maps rows to a discriminated union.
+model Item {
+  // = Blizzard item ID, so no autoincrement.
+  id             Int             @id
+  sourceId       Int             @map("source_id")
+  source         ItemSource      @relation(fields: [sourceId], references: [id])
+  name           String          @db.VarChar(255)
+  // ImageKit key of the icon, = the item ID as text.
+  imgId          String?         @map("img_id") @db.VarChar(255)
+  slot           ItemSlot
+  armorType      ArmorType?      @map("armor_type")
+  weaponType     WeaponType?     @map("weapon_type")
+  offhandType    OffhandType?    @map("offhand_type")
+  mainStats      MainStat[]      @map("main_stats")
+  secondaryStats SecondaryStat[] @map("secondary_stats")
+  // Trinkets only; empty for every other slot.
+  roles          Role[]
+  specialEffect  String?         @map("special_effect")
+  importedFrom   ImportedFrom    @map("imported_from")
+  // Raw import record as received, for debugging. Never returned by public
+  // endpoints.
+  sourcePayload  Json?           @map("source_payload")
+
+  @@map("item")
 }
 
 // ───────────── Classes and specs ─────────────

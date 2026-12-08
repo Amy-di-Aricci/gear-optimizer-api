@@ -5,6 +5,7 @@ import {
   PrismaClient,
   SeasonStatus,
 } from '../../src/generated/prisma/client';
+import { resetGameData } from './reset';
 
 // Constraint tests for expansion, season, instance, season_instance and
 // data_version (docs/data-model.md#game-data): each one writes a row the
@@ -26,10 +27,7 @@ describe.skipIf(!process.env.DATABASE_URL)(
     });
 
     beforeEach(async () => {
-      await prisma.seasonInstance.deleteMany();
-      await prisma.season.deleteMany();
-      await prisma.instance.deleteMany();
-      await prisma.expansion.deleteMany();
+      await resetGameData(prisma);
     });
 
     const midnight = {

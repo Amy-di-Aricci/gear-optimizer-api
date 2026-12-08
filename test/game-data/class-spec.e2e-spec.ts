@@ -7,6 +7,7 @@ import {
   Role,
   WeaponType,
 } from '../../src/generated/prisma/client';
+import { resetGameData } from './reset';
 
 // Constraint tests for character_class and spec (docs/data-model.md#game-data):
 // each one writes a row the database must reject. Talks to Prisma directly,
@@ -27,8 +28,7 @@ describe.skipIf(!process.env.DATABASE_URL)(
     });
 
     beforeEach(async () => {
-      await prisma.spec.deleteMany();
-      await prisma.characterClass.deleteMany();
+      await resetGameData(prisma);
     });
 
     const druid = { name: 'Druid', blizzardClassId: 11 };

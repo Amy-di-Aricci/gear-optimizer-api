@@ -71,6 +71,7 @@ erDiagram
     int id PK
     enum type "DUNGEON | RAID"
     int instance_id FK, UK "dungeons only"
+    enum instance_type "always DUNGEON when set"
     int raid_boss_id FK, UK "raids only"
   }
   item {
