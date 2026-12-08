@@ -1,4 +1,4 @@
-import { Controller, Get, Header } from '@nestjs/common';
+import { Controller, Get } from '@nestjs/common';
 import { ApiOkResponse, ApiProperty, ApiTags } from '@nestjs/swagger';
 import { Public } from '../auth/access-policy.decorator';
 
@@ -14,7 +14,6 @@ export class HealthDto {
 export class HealthController {
   @Get()
   @Public()
-  @Header('Cache-Control', 'no-store')
   @ApiOkResponse({ type: HealthDto })
   check(): HealthDto {
     return { status: 'ok' };

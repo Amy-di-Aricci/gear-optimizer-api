@@ -1,6 +1,6 @@
 # API
 
-Status: draft · Last updated: 2026-10-12 · Part of the [backend migration plan](overview.md)
+Status: draft · Last updated: 2026-12-08 · Part of the [backend migration plan](overview.md)
 
 ## API outline
 
@@ -10,6 +10,8 @@ Public (no auth). Visitors don't call these directly: they read the [static snap
 - `GET /api/seasons/:code`: season with its instances and raid bosses
 - `GET /api/seasons/:code/items`: **all items for the season in one response** (a few hundred rows, tens of KB gzipped). The frontend keeps filtering on the client: it's instant for the user.
 - `GET /api/specs`: classes and specs
+
+Built so far (2026-12-08): `meta`, `expansions`, `seasons`, `seasons/:code` and `specs`. Until the [snapshot build token](security.md#snapshot-build-token) and the trusted proxy land, they are `@Public()` and open to anyone. Their responses use only codes and Blizzard IDs as identifiers, never database IDs, because those differ between databases. Specs are identified by `blizzardSpecId`; the frontend's own codes (`PROT_W`, …) aren't stored, so the frontend maps by Blizzard spec ID. `seasons/:code` returns the season with its rotation: dungeons, then raids with their bosses in encounter order. A malformed code gets `400`, an unknown one `404`. Every API response carries `Cache-Control: no-store`, set globally in `app.setup.ts`. The in-memory cache keyed by `data_version` (see [inside the API](#inside-the-api)) is not built yet: only builds call these routes, so it can wait until it's measured.
 
 ### Item response shape
 
