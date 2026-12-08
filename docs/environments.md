@@ -1,6 +1,6 @@
 # Environments
 
-Status: draft · Last updated: 2026-10-12 · Part of the [backend migration plan](overview.md)
+Status: draft · Last updated: 2026-12-08 · Part of the [backend migration plan](overview.md)
 
 Three stages. **Only the code is shared.** Each deployed stage has its own accounts or projects on every service, its own secrets and its own data, so a mistake in one stage can't reach the other.
 
@@ -62,12 +62,13 @@ Anything two stages share is a door between them. Examples of what goes wrong:
 
 ## Staging and production
 
-Set up once per stage. The names match `render.yaml` and the workflows.
+Set up once per stage. The names match `render/staging.yaml`, `render/production.yaml` and the workflows.
 
-**Neon:** one project per stage, in Frankfurt. In each project, two roles: a **migration** role that owns the schema, and an **app** role with read/write on tables but no DDL ([least privilege](security.md#also-important)).
+**Neon:** one project per stage, in AWS Frankfurt, on the same major PostgreSQL version as CI. In each project, two roles ([least privilege](security.md#also-important)):
+- **Migration role:** the database owner Neon creates with the project (e.g. `neondb_owner`). It owns the schema and is used only by CI, through the **direct** (non-pooled) URL: `prisma migrate deploy` needs a session-level connection, which the pooler doesn't guarantee.
+- **App role `gear_app`:** read/write on rows, no DDL. Created with SQL by `scripts/db/setup-stage-roles.sql` (run as the migration role after the first deploy), because roles created in the Neon console get `neon_superuser`. Render uses its **pooled** URL (host with `-pooler`).
 
-**Render:** one workspace per stage, each with one service. On each service, set `DATABASE_URL` to the app role's connection string, plus that stage's other secrets as they arrive (Netlify build hook URL, proxy signing secret, `SNAPSHOT_TOKEN_HASH`, session secret, OAuth secrets). Keep auto-deploy off. Suspend the staging service while nobody is testing, so it uses no hours.
-- `render.yaml` still defines both services in one Blueprint. Split it into one Blueprint per stage when the workspaces are separated.
+**Render:** one workspace per stage, each with one service, created from that stage's Blueprint file (`render/staging.yaml` or `render/production.yaml`). On each service, set `DATABASE_URL` to the app role's pooled connection string, plus that stage's other secrets as they arrive (Netlify build hook URL, proxy signing secret, `SNAPSHOT_TOKEN_HASH`, session secret, OAuth secrets). Keep auto-deploy off: CI calls the deploy hook after migrations, pinned to the migrated commit (`ref`). Suspend the staging service while nobody is testing, so it uses no hours.
 
 **Netlify (frontend repo):** two sites per stage, public and admin, so four in total. Each has its own `API_ORIGIN` and proxy signing secret; the public site also has the build hook that rebuilds the snapshot and the `SNAPSHOT_TOKEN` its build uses to read the API ([snapshot build token](security.md#snapshot-build-token)). Details: the frontend's `docs/backend-migration.md`.
 
@@ -79,7 +80,7 @@ Set up once per stage. The names match `render.yaml` and the workflows.
 - Environments `staging` and `production`, each with secrets:
   - `MIGRATION_DATABASE_URL`: the migration role's URL for that stage;
   - `RENDER_DEPLOY_HOOK_URL`: that stage's Render deploy hook (a secret, see [public repositories](overview.md#no-leaks)).
-- On `production`: a required reviewer, and deployments limited to the `deploy` branch.
+- Deployments limited to `main` on `staging` and to `deploy` on `production`, so a workflow on any other branch can't read that stage's secrets. On `production` also a required reviewer.
 - Repository variables `STAGING_DEPLOY_ENABLED=true` and, once production is set up, `PRODUCTION_DEPLOY_ENABLED=true`.
 
 ### Release flow

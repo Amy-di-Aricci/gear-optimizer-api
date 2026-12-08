@@ -1,0 +1,26 @@
+# Render Blueprint for STAGING. Apply it in the staging Render workspace only
+# (New > Blueprint, Blueprint path `render/staging.yaml`); production has its
+# own workspace and its own file (docs/environments.md).
+# Deploys are triggered by CI (deploy hook, pinned to the migrated commit),
+# never by Render's auto-deploy. DATABASE_URL is entered once, at creation.
+services:
+  - type: web
+    name: gear-optimizer-api-staging
+    runtime: node
+    region: frankfurt
+    plan: free
+    branch: main
+    autoDeployTrigger: 'off'
+    # NODE_ENV=production would make plain `npm ci` skip the dev dependencies
+    # the build needs (Nest CLI, Prisma CLI).
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm run start:prod
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: APP_ENV
+        value: staging
+      # Neon pooled URL of the gear_app role (scripts/db/setup-stage-roles.sql).
+      - key: DATABASE_URL
+        sync: false
