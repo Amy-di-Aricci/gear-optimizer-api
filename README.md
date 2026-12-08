@@ -43,6 +43,8 @@ npm run db:migrate -- --name <change>   # creates and applies a migration on the
 
 Staging and production migrations run only from CI (`prisma migrate deploy`).
 
+After pulling changes that touch `prisma/`, run `npm run db:generate` and `npm run db:migrate` again: the generated client in `src/generated/prisma` isn't committed, so an old one stays until you regenerate it.
+
 `npm run db:seed` loads the legacy game data (about 900 items) into an empty database and refuses to run otherwise. To start over locally: `npx prisma migrate reset`, then `npm run db:seed`. See [data model](docs/data-model.md#seeding-from-the-legacy-frontend-data-phase-1).
 
 ### Tests and checks

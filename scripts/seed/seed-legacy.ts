@@ -134,6 +134,13 @@ export async function seedLegacyData(
   prisma: PrismaClient,
   data: LegacyData,
 ): Promise<SeedCounts> {
+  // src/generated/prisma isn't committed. A client generated before the
+  // item tables existed has no ImportedFrom enum.
+  if (!ImportedFrom) {
+    throw new Error(
+      'The generated Prisma client is out of date. Run `npm run db:generate`, then seed again.',
+    );
+  }
   const ref = data.reference;
   const allItems = [
     ...data.items.map((item) => ({ item, from: ImportedFrom.PRE_RELEASE })),
