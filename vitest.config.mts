@@ -54,6 +54,9 @@ export default defineConfig({
         test: {
           name: 'e2e',
           include: ['test/**/*.e2e-spec.ts'],
+          // The files share one test database and each one empties the
+          // game-data tables before every test, so they run one at a time.
+          fileParallelism: false,
           globalSetup: ['test/global-setup.ts'],
         },
       },

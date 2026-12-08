@@ -65,8 +65,9 @@ CREATE TABLE item_source (
   id           serial PRIMARY KEY,
   type         varchar(16) NOT NULL,              -- DUNGEON | RAID
   instance_id  integer UNIQUE,                    -- set for dungeons
+  instance_type varchar(16),                      -- DUNGEON when instance_id is set
   raid_boss_id integer UNIQUE REFERENCES raid_boss (id),  -- set for raids
-  FOREIGN KEY (instance_id, type) REFERENCES instance (id, type)
+  FOREIGN KEY (instance_id, instance_type) REFERENCES instance (id, type)
 );
 
 CREATE TABLE item (
@@ -80,7 +81,7 @@ CREATE TABLE item (
   offhand_type    varchar(32),                       -- OFFHAND | SHIELD
   main_stats      text[] NOT NULL,                   -- INT | STR | AGI
   secondary_stats text[] NOT NULL,                   -- CRIT | HASTE | VERS | MASTERY
-  roles           text[],                            -- trinkets only
+  roles           text[] NOT NULL,                   -- trinkets only; empty for other slots
   special_effect  text,
   imported_from   varchar(16) NOT NULL,              -- PRE_RELEASE | RETAIL | MANUAL
   source_payload  jsonb                              -- raw import record, for debugging
@@ -230,8 +231,10 @@ ALTER TABLE raid_boss ADD CONSTRAINT raid_boss_in_raid
 
 ALTER TABLE item_source ADD CONSTRAINT item_source_dungeon_or_raid_boss CHECK (
   CASE type
-    WHEN 'DUNGEON' THEN instance_id IS NOT NULL AND raid_boss_id IS NULL
-    WHEN 'RAID'    THEN raid_boss_id IS NOT NULL AND instance_id IS NULL
+    WHEN 'DUNGEON' THEN instance_id IS NOT NULL AND instance_type IS NOT NULL
+                        AND instance_type = 'DUNGEON' AND raid_boss_id IS NULL
+    WHEN 'RAID'    THEN raid_boss_id IS NOT NULL
+                        AND instance_id IS NULL AND instance_type IS NULL
     ELSE false
   END
 );
@@ -255,7 +258,7 @@ ALTER TABLE item ADD CONSTRAINT item_weapon_type_matches_slot CHECK (
 );
 
 ALTER TABLE item ADD CONSTRAINT item_roles_only_on_trinkets
-  CHECK ((slot = 'TRINKET') = (roles IS NOT NULL));
+  CHECK ((slot = 'TRINKET') = (cardinality(roles) > 0));
 
 ALTER TABLE character ADD CONSTRAINT character_from_bnet
   CHECK (identity_provider = 'BNET');
